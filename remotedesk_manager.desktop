@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=RemoteDesk Manager
+Comment=Manage and launch remote desktop connections
+Exec=bash -c "source ~/miniconda3/etc/profile.d/conda.sh && conda activate remotedesk && python /home/winadmin/projects/ubuntuToWindowsRemoteDesktop/app/main.py"
+Icon=/home/winadmin/projects/ubuntuToWindowsRemoteDesktop/assets/icon.svg
+Terminal=false
+Categories=Network;RemoteAccess;Utility;
+StartupWMClass=remotedesk-manager
+Keywords=rdp;ssh;remote;desktop;vnc;
